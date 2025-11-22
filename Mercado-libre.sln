@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mercado-libre.API", "Mercado-libre.API\Mercado-libre.API.csproj", "{F38B76B2-3D48-43AC-AE7D-FBD2E0EC13C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F38B76B2-3D48-43AC-AE7D-FBD2E0EC13C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F38B76B2-3D48-43AC-AE7D-FBD2E0EC13C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F38B76B2-3D48-43AC-AE7D-FBD2E0EC13C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F38B76B2-3D48-43AC-AE7D-FBD2E0EC13C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
